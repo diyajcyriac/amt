@@ -1,0 +1,98 @@
+.clients-section {
+  text-align: center;
+  padding: 60px 150px;
+  background: white;
+}
+
+.clients-section h3 {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+.clients-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.client-logo {
+  height: 150px;
+  width: auto;
+  opacity: 0.9;
+  transition: all 0.2s ease;
+  object-fit: contain;
+}
+
+.client-logo:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .clients-section {
+    padding: 60px 80px;
+  }
+
+  .clients-logos {
+    gap: 40px;
+  }
+
+  .client-logo {
+    height: 120px;
+  }
+}
+
+/* Small Tablet */
+@media (max-width: 900px) {
+  .clients-section {
+    padding: 50px 40px;
+  }
+
+  .clients-logos {
+    gap: 30px;
+  }
+
+  .client-logo {
+    height: 100px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .clients-section {
+    padding: 40px 20px;
+  }
+
+  .clients-section h3 {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .clients-logos {
+    gap: 25px;
+  }
+
+  .client-logo {
+    height: 80px;
+    flex: 1 1 calc(50% - 25px);
+    max-width: calc(50% - 25px);
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .clients-logos {
+    gap: 20px;
+  }
+
+  .client-logo {
+    height: 60px;
+    flex: 1 1 calc(50% - 20px);
+    max-width: calc(50% - 20px);
+  }
+}

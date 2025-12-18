@@ -1,0 +1,156 @@
+.subscribe-section {
+  background: #e7f4fc;
+  padding: 100px 150px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.subscribe-section h2 {
+  font-size: 22px;
+  color: #111;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  line-height: 1.4;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+
+.subscribe-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.subscribe-input {
+  flex: 1;
+  padding: 18px 20px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 14px;
+  background: white;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.08);
+  min-width: 200px;
+}
+
+.subscribe-btn {
+  padding: 18px 28px;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.subscribe-btn:hover {
+  background: #333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.star-icon,
+.q-icon {
+  position: absolute;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.star-icon {
+  top: 20px;
+  left: 20px;
+  width: 80px;
+  height: auto;
+}
+
+.q-icon {
+  bottom: 20px;
+  right: 20px;
+  width: 100px;
+  height: auto;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .subscribe-section {
+    padding: 80px 80px;
+  }
+
+  .subscribe-box {
+    max-width: 500px;
+  }
+}
+
+/* Small Tablet */
+@media (max-width: 900px) {
+  .subscribe-section {
+    padding: 60px 40px;
+  }
+
+  .subscribe-box {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .subscribe-input {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .subscribe-btn {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .star-icon,
+  .q-icon {
+    display: none;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .subscribe-section {
+    padding: 50px 20px;
+  }
+
+  .subscribe-section h2 {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  .subscribe-input {
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .subscribe-btn {
+    padding: 15px;
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .subscribe-section h2 {
+    font-size: 16px;
+  }
+
+  .subscribe-input {
+    font-size: 13px;
+  }
+
+  .subscribe-btn {
+    font-size: 13px;
+  }
+}

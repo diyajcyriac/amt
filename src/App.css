@@ -1,0 +1,100 @@
+/* Global Reset & Variables */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-blue: #0ea5e9;
+  --dark-blue: #0284c7;
+  --light-blue: #e8f5ff;
+  --lighter-blue: #e7f4fc;
+  --text-dark: #111;
+  --text-gray: #555;
+  --text-light-gray: #4b5563;
+  --white: #ffffff;
+  --off-white: #f4f4f4;
+  --light-gray: #f7f7f7;
+  --border-gray: #e5e5e5;
+  --shadow: rgba(0, 0, 0, 0.08);
+  --purple-light: #f0eaff;
+  --green-light: #e7ffd9;
+  --blue-light: #e0ebff;
+  --orange-light: #ffe5d6;
+  --feature-green: #d3ffe6;
+  --feature-blue: #d9e6ff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.highlight {
+  color: var(--primary-blue);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--dark-blue);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--primary-blue);
+  color: var(--primary-blue);
+  background: none;
+}
+
+.btn-outline:hover {
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+/* Responsive Container */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Mobile First - Base styles */
+@media (max-width: 768px) {
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}

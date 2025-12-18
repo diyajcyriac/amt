@@ -1,0 +1,293 @@
+.feature-heading {
+  text-align: center;
+  padding: 50px 20px;
+  color: #1f2937;
+}
+
+.feature-heading h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.feature-heading p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.feature-section {
+  padding: 80px 150px;
+}
+
+.feature-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 100px;
+  gap: 60px;
+}
+
+.feature-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.feature-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+}
+
+.feature-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  object-fit: contain; /* Ensures image fits without distortion */
+}
+
+.feature-heading-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.circle-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.circle-icon.green {
+  background: #d3ffe6;
+}
+
+.circle-icon.blue {
+  background: #d9e6ff;
+}
+
+.feature-heading-row h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+  font-weight: 600;
+}
+
+.feature-heading-row p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.feature-text h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 20px 0;
+}
+
+.feature-desc {
+  color: #555;
+  line-height: 1.6;
+  font-size: 16px;
+  max-width: 500px;
+}
+
+/* ====================== RESPONSIVE STYLES ====================== */
+
+/* Large Tablets & Small Laptops (1024px - 1200px) */
+@media (max-width: 1200px) {
+  .feature-section {
+    padding: 80px 100px;
+  }
+
+  .feature-image img {
+    max-width: 450px;
+  }
+}
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+  .feature-section {
+    padding: 60px 80px;
+  }
+
+  .feature-row {
+    gap: 40px;
+    margin-bottom: 80px;
+  }
+
+  .feature-text h2 {
+    font-size: 28px;
+  }
+
+  .feature-desc {
+    font-size: 15px;
+  }
+
+  .feature-image img {
+    max-width: 400px;
+  }
+}
+
+/* Small Tablets (600px - 768px) */
+@media (max-width: 900px) {
+  .feature-section {
+    padding: 50px 40px;
+  }
+
+  .feature-row {
+    flex-direction: column;
+    margin-bottom: 80px;
+    gap: 40px;
+  }
+
+  .feature-row.reverse {
+    flex-direction: column;
+  }
+
+  .feature-text,
+  .feature-image {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .feature-heading h2 {
+    font-size: 28px;
+  }
+
+  .feature-text h2 {
+    font-size: 26px;
+  }
+
+  .feature-image img {
+    max-width: 500px;
+    width: 90%;
+  }
+
+  .feature-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+/* Mobile Phones (480px - 768px) */
+@media (max-width: 768px) {
+  .feature-section {
+    padding: 40px 20px;
+  }
+
+  .feature-heading {
+    padding: 30px 20px;
+  }
+
+  .feature-heading h2 {
+    font-size: 24px;
+  }
+
+  .feature-heading p {
+    font-size: 16px;
+  }
+
+  .feature-row {
+    margin-bottom: 60px;
+    gap: 30px;
+  }
+
+  .feature-heading-row {
+    flex-direction: row; /* Keep row layout on mobile for this element */
+    align-items: center;
+    gap: 15px;
+  }
+
+  .feature-text h2 {
+    font-size: 22px;
+    margin: 15px 0;
+  }
+
+  .feature-desc {
+    font-size: 15px;
+  }
+
+  .circle-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .feature-image img {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+/* Small Mobile Phones (320px - 480px) */
+@media (max-width: 480px) {
+  .feature-heading h2 {
+    font-size: 22px;
+  }
+
+  .feature-text h2 {
+    font-size: 20px;
+  }
+
+  .feature-heading-row h4 {
+    font-size: 16px;
+  }
+
+  .feature-desc {
+    font-size: 14px;
+  }
+
+  .feature-image img {
+    max-width: 320px;
+  }
+
+  .circle-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .feature-heading-row {
+    gap: 12px;
+  }
+}
+
+/* Extra Small Mobile Phones (< 320px) */
+@media (max-width: 320px) {
+  .feature-section {
+    padding: 30px 15px;
+  }
+
+  .feature-heading h2 {
+    font-size: 20px;
+  }
+
+  .feature-text h2 {
+    font-size: 18px;
+  }
+
+  .feature-image img {
+    max-width: 280px;
+  }
+
+  .feature-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
